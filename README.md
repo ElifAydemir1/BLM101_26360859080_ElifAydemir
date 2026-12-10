@@ -29,7 +29,7 @@ BLM101_25360859088_FeyzaGuresen/
 │
 ├── sunum.pdf        # 30 sayfalık teorik sunum (PDF)
 ├── README.md        # Proje dokümantasyonu (Bu dosya)
-
+```
 ---
 
 ## ⚙️ Kurulum ve Çalıştırma
