@@ -22,7 +22,7 @@ BLM101 Bilgisayar Mühendisliğine Giriş - Dönem Projesi
 ## 📂 Proje Dizin Yapısı
 
 ```text
-BLM101_25360859088_FeyzaGuresen/
+BLM101_26360859080_ElifAydemir/
 │
 ├── src/
 │   └── main.py      # Ana CPU simülatörü programı
