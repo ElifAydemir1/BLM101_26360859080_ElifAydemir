@@ -32,32 +32,32 @@ BLM101_25360859088_FeyzaGuresen/
 
 ---
 
-⚙️ Kurulum ve Çalıştırma
+## ⚙️ Kurulum ve Çalıştırma
 
-Gereksinimler
+- Gereksinimler
 
-Projeyi çalıştırmak için aşağıdaki yazılımlara ihtiyaç duyulmaktadır:
+- Projeyi çalıştırmak için aşağıdaki yazılımlara ihtiyaç duyulmaktadır:
 
-Python 3.x
+- Python 3.x
 
-Visual Studio Code veya Python destekleyen başka bir kod editörü.
+- Visual Studio Code veya Python destekleyen başka bir kod editörü.
 
-Kurulum Adımları
+- Kurulum Adımları
 
-Proje GitHub üzerinden bilgisayara indirilir.
+- Proje GitHub üzerinden bilgisayara indirilir.
 
-İndirilen proje klasörü açılır.
+- İndirilen proje klasörü açılır.
 
-Python kodunun bulunduğu main.py dosyası kontrol edilir.
+- Python kodunun bulunduğu main.py dosyası kontrol edilir.
 
-Terminal açılarak proje klasörüne gidilir.
+- Terminal açılarak proje klasörüne gidilir.
 
-Programın Çalıştırılması
+- Programın Çalıştırılması
 
-Terminal üzerinden aşağıdaki komut kullanılarak program çalıştırılır:
+- Terminal üzerinden aşağıdaki komut kullanılarak program çalıştırılır:
 
-python src/main.py
+- python src/main.py
 
-Windows sistemlerinde alternatif olarak:
+- Windows sistemlerinde alternatif olarak:
 
-py src/main.py
+- py src/main.py
