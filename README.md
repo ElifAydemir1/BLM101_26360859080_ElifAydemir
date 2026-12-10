@@ -97,3 +97,14 @@ Dört Full Adder devresinin ardışık bağlanmasıyla Ripple-Carry Adder yapıs
 ```
 
 **Sonuç:** `10001`
+## Test Sonuçları
+
+| 1. Sayı | 2. Sayı | Beklenen Sonuç |
+|---------|---------|----------------|
+| 0000    | 0000    | 00000          |
+| 0001    | 0010    | 00011          |
+| 0111    | 0001    | 01000          |
+| 1011    | 0110    | 10001          |
+| 1111    | 1111    | 11110          |
+
+Testlerde farklı giriş kombinasyonları denenerek toplama ve elde aktarımı kontrol edilmiştir.
