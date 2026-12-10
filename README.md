@@ -31,3 +31,33 @@ BLM101_25360859088_FeyzaGuresen/
 ├── README.md        # Proje dokümantasyonu (Bu dosya)
 
 ---
+
+⚙️ Kurulum ve Çalıştırma
+
+Gereksinimler
+
+Projeyi çalıştırmak için aşağıdaki yazılımlara ihtiyaç duyulmaktadır:
+
+Python 3.x
+
+Visual Studio Code veya Python destekleyen başka bir kod editörü.
+
+Kurulum Adımları
+
+Proje GitHub üzerinden bilgisayara indirilir.
+
+İndirilen proje klasörü açılır.
+
+Python kodunun bulunduğu main.py dosyası kontrol edilir.
+
+Terminal açılarak proje klasörüne gidilir.
+
+Programın Çalıştırılması
+
+Terminal üzerinden aşağıdaki komut kullanılarak program çalıştırılır:
+
+python src/main.py
+
+Windows sistemlerinde alternatif olarak:
+
+py src/main.py
