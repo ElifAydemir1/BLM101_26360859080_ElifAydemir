@@ -1,31 +1,35 @@
-# BLM101_26360859080_ElifAydemir
-Sayısal Mantık ve Aritmetik Devreler Proje Ödevi
-4-Bit Full Adder Simülasyonu
+BLM101 Bilgisayar Mühendisliğine Giriş - Dönem Projesi
 
-Öğrenci Adı Soyadı: Elif Aydemir
-Öğrenci Numarası: 26360859080
-Ders: Bilgisayar Mühendisliğine Giriş
-Proje Konusu: Sanal Kapılar ile 4-Bit Tam Toplayıcı (Full Adder) Simülatörü
-Programlama Dili: Python
+📌 Öğrenci Bilgileri
 
-Proje Hakkında
+Adı Soyadı: [Adını Soyadını Yaz]
 
-Bu projede, Python programlama dili kullanılarak 4-bit Full Adder devresinin simülasyonu gerçekleştirilmiştir. Toplama işlemi hazır + operatörü kullanılmadan, mantık kapıları aracılığıyla modellenmiştir.
+Öğrenci Numarası: [Öğrenci Numaranı Yaz]
 
-Kullanılan Mantık Kapıları
+Üniversite: Bursa Teknik Üniversitesi
 
-AND
+Bölüm: Bilgisayar Mühendisliği
 
-OR
+Ders: BLM101 Bilgisayar Mühendisliğine Giriş
 
-XOR
+Proje Dili: Python
 
-Proje Dosyaları
+🎯 Proje Konusu
 
-src/main.py – Python kaynak kodu
+Sanal Kapılar ile 4-Bit Tam Toplayıcı (Full Adder) Simülatörü
 
-sunum.pdf – Proje sunumu
+Bu projede, sayısal mantık ve aritmetik devreler konusu kapsamında, mantık kapıları kullanılarak dört bitlik ikili sayıların toplanmasını gerçekleştiren bir simülatör geliştirilmiştir.
 
-Çalıştırma
+Projenin temel amacı, bilgisayarların toplama işlemini donanımsal düzeyde nasıl gerçekleştirdiğini Python programlama dili aracılığıyla göstermektir.
 
-Proje dosyasını Python ortamında çalıştırarak simülasyonu deneyebilirsiniz.
+Proje kapsamında:
+
+AND, OR ve XOR mantık kapılarının simülasyonu
+
+Half Adder (Yarım Toplayıcı) tasarımı
+
+Full Adder (Tam Toplayıcı) tasarımı
+
+4-Bit Ripple-Carry Adder (Dalgalı Taşımalı Toplayıcı) yapısı
+
+Taşıma (Carry) işlemlerinin basamaklar arasında aktarılması
