@@ -14,8 +14,7 @@ BLM101 Bilgisayar Mühendisliğine Giriş - Dönem Projesi
 
 ## 🎯 Proje Konusu
 
-### Sayısal Mantık ve Aritmetik Devreler (Full 
-Adder Simülatörü) 
+### Sayısal Mantık ve Aritmetik Devreler (Full Adder Simülatörü) 
 
 
 
