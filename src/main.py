@@ -1,7 +1,5 @@
-# ==========================================
 # PROJE: 4-BIT FULL ADDER SIMULATOR
 # KONU: Sayisal Mantik ve Aritmetik Devreler
-# ==========================================
 
 
 # 1. TEMEL MANTIK KAPILARI
@@ -130,3 +128,4 @@ def main():
 # Program dogrudan calistirildiginda main fonksiyonu baslatilir.
 if __name__ == "__main__":
     main()
+
