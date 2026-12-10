@@ -17,7 +17,7 @@ BLM101 Bilgisayar Mühendisliğine Giriş - Dönem Projesi
 ### Sayısal Mantık ve Aritmetik Devreler (Full 
 Adder Simülatörü) 
 
-Projenin açıklaması buraya gelecek.
+
 
 ---
 
